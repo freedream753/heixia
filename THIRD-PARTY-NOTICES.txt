@@ -1,4 +1,4 @@
-Heixia Windows x64 1.0.0 (2027-01-02)
+Heixia Windows x64 1.0.1 (2027-01-02)
 黑匣为基于 Cap 桌面端进行修改的独立维护版本，包含 OBS 录制组件和 FFmpeg 媒体组件。
 改动包括 Windows 本地录制、游戏回合分片、分享、用户界面和更新服务。
 https://github.com/CapSoftware/Cap
